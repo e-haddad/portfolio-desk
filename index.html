@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edward Haddad — Electrical &amp; Computer Engineer</title>
+<meta name="description" content="Edward Haddad builds where circuits meet intelligence: edge AI, FPGA DSP, EV charging hardware, gesture control and local AI. Explore his desk.">
+<meta property="og:title" content="Edward Haddad — Electrical & Computer Engineer">
+<meta property="og:description" content="Explore my desk: every object on it is something I built.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="preload" href="/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body class="desk-page">
+<div id="stage" aria-hidden="true"></div>
+
+<header class="top hud-top">
+  <a class="brand" href="/"><span class="brand-name">Edward Haddad</span><span class="brand-title">Electrical &amp; Computer Engineer</span></a>
+  <nav aria-label="Main">
+    <a class="btn btn-primary" href="/projects/">Projects</a>
+    <a class="btn" href="/resume.pdf" download>Résumé</a>
+    <a class="btn" id="contact-link" href="mailto:you@example.com">Contact</a>
+  </nav>
+</header>
+
+<div id="label" class="obj-label" role="presentation"></div>
+
+<nav id="hotspots" class="hotspots" aria-label="Objects on the desk"></nav>
+
+<p id="hint" class="hint">Everything on this desk is something I built. <span>Hover, then click.</span></p>
+
+<aside id="panel" class="panel" aria-live="polite" hidden></aside>
+
+<div id="loader" class="loader" role="status">
+  <p class="loader-name">Edward Haddad</p>
+  <div class="loader-bar"><span id="loader-fill"></span></div>
+  <p id="loader-text" class="loader-text">Setting up the desk…</p>
+</div>
+
+<div id="nogl" class="nogl" hidden>
+  <h1>The desk needs WebGL.</h1>
+  <p>Your browser or device can't draw the 3D desk. Everything is still here:</p>
+  <a class="btn btn-primary" href="/projects/">Browse the projects</a>
+</div>
+
+<noscript><p class="nogl">This desk needs JavaScript. <a href="/projects/">Browse the projects instead.</a></p></noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

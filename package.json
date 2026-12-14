@@ -1,0 +1,27 @@
+{
+  "name": "the-desk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "pages": "node scripts/build-pages.mjs",
+    "dev": "npm run pages && vite",
+    "prebuild": "npm run pages",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "artifact": "npm run build && node scripts/make-artifact.mjs dist dist-artifact"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "n8ao": "^2.1.1",
+    "postprocessing": "^6.39.6",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}
